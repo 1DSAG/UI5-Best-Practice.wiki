@@ -1,3 +1,18 @@
 Agenda
-- 
-- 
+- Top Collection Progress
+  - [Topic Collection Progress](https://1dsag.github.io/UI5-Best-Practice/topic_collection/)
+- Added Emojis
+- Improved [Contributing Guideline](https://github.com/marianfoo/UI5-Best-Practice/blob/main/contributing.md)
+  - Folder Structure
+  - Metadata in Pages
+  - Sample App
+  - Emojis
+  - Linting
+- [Fix Folder Structure and Filenames to md](https://github.com/1DSAG/UI5-Best-Practice/pull/92)
+- License to CC BY 4.0
+- Create PDF automatically
+- Markdown Linting
+- Add Typescript script for linting
+- Improve Contributing Guide
+- Sample Apps Overview Page
+- More DSAG Leitfaden on GitHub, i´ll advise
