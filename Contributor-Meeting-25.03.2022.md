@@ -38,6 +38,7 @@
   - [MarkdownFile.ts](https://github.com/marianfoo/UI5-Best-Practice/blob/main/ts/MarkdownFile.ts)
   - [PDF](https://github.com/1DSAG/UI5-Best-Practice/blob/main/UI5%20Best%20Practice%20Guide.pdf)
   - may use releases?
+  - --> remove PDF, document NPM script
 - [Update dependencies](https://github.com/1DSAG/UI5-Best-Practice/pull/118/files)
 
 ## Organizational
@@ -45,7 +46,7 @@
 - DSAG
   - [DSAG info meeting 28.01.22](https://dsagnet.de/dsag-event?id=251945&app=info)
   - More DSAG Leitfaden on GitHub comming,  @marianfoo will advise
-- Meeting every last Friday at 13:00 ok?
+- Meeting every last Friday in the month at 13:00 - 14:00 ok?
   - Something like occasional consultation?
 - Expert panel in connection with UI5con in Walldorf
 
