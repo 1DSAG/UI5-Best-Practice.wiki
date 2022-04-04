@@ -1,0 +1,1 @@
+- Gem zum einbinden von Code Snippets aus den Samples https://github.com/1DSAG/UI5-Best-Practice/issues/129
